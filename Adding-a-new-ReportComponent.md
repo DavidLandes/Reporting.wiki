@@ -1,7 +1,7 @@
 ### Before you start...
 - A `ReportComponent` should be an element of a report that can be converted directly into HTML.
 - A `ReportComponent` that acts as a container should only hold other report components.
-- `ReportComponent.ToHtml()` should generate **ALL** HTML code for the `ReportComponent` using 'Reporting.Tag` and the provided Methods.
+- `ReportComponent.ToHtml()` should generate **ALL** HTML code for the `ReportComponent` using `Reporting.Tag` and the provided Methods.
 
 ### Steps:
 1. Make sure the new class inherits `ReportComponent`.

@@ -1,6 +1,6 @@
 ### Before you start...
 - A `ReportComponent` should be an element of a report that can be converted directly into HTML.
-- `ReportComponent.ToHtml()` should generate **ALL** HTML code for the `ReportComponent` using `Reporting.Tag` and the provided Methods.
+- `ReportComponent.ToHtml()` should generate **ALL** HTML code for the `ReportComponent` using `Reporting.Tag` and the provided Methods. Don't try to manually write the HTML.
 
 ### Steps:
 1. Make sure the new class inherits `ReportComponent`.

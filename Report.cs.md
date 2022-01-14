@@ -4,10 +4,8 @@ Also see [ReportParser](ReportParser.cs)
     - Provides a page format for the report contents. 
 - **Organization**: 
     - Search for report components by ID.
-- **Serialization**: 
-    - Serialize reports into a file & transfer between application instances. 
 - **Templates**: 
-    - De-serialize report templates and insert data.
+    - Reports can saved into a file or loaded from a file using `ReportParser`. Reuse the same report templates & insert data where needed.
 
 ### Setting Size
 ```cs

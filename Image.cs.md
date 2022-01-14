@@ -1,5 +1,5 @@
 ## Usage
-- A simple text container.
+- Displays an image file.
 
 ### Setting Size
 ```cs

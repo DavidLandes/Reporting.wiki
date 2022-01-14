@@ -1,5 +1,7 @@
 ## Usage
-- A simple text container.
+- Serialize `Report` objects into files.
+- De-serialize valid files into `Report` objects.
+- Save/Load Report template files. 
 
 ### Setting Size
 ```cs

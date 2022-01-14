@@ -11,7 +11,7 @@ Text name = new Text("Bill Johnson");
 
 ```
 
-### Set Text value.
+### Set Text value
 ```cs
 Text address = new Text();
 

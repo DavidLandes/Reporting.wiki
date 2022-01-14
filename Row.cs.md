@@ -1,5 +1,5 @@
 ## Usage
-- A simple text container.
+- Store other components in a row.
 
 ### Setting Size
 ```cs

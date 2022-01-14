@@ -1,8 +1,12 @@
 ## Usage
-- **Structure**: Provides a page format for the report contents. 
-- **Searching**: Search for report components by ID.
-- **Serialization**: Serialize reports into a file & transfer between application instances. 
-- **Templates**: De-serialize report templates and insert data.
+- **Structure**: 
+    - Provides a page format for the report contents. 
+- **Searching**: 
+    - Search for report components by ID.
+- **Serialization**: 
+    - Serialize reports into a file & transfer between application instances. 
+- **Templates**: 
+    - De-serialize report templates and insert data.
 
 ### Setting Size
 ```cs

@@ -1,7 +1,7 @@
 ## Usage
 - **Structure**: 
     - Provides a page format for the report contents. 
-- **Searching**: 
+- **Organization**: 
     - Search for report components by ID.
 - **Serialization**: 
     - Serialize reports into a file & transfer between application instances. 

@@ -1,5 +1,5 @@
 ## Usage
-- A simple text container.
+- A text container where font size is set using HTML heading styling.
 
 ### Setting Size
 ```cs

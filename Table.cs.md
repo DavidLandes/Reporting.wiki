@@ -1,5 +1,5 @@
 ## Usage
-- A simple text container.
+- A simple table with header and data rows.
 
 ### Setting Size
 ```cs
